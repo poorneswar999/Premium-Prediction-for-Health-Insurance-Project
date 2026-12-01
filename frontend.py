@@ -69,4 +69,4 @@ if submitted:
      
      data_df[scale_cols] = scaler.transform(data_df[scale_cols])
      predicted_premium = model.predict(data_df)
-     st.success(f"Premium need to pay : {predicted_premium[0]}")
+     st.success(f"Premium need to pay :  {predicted_premium[0]:.2f}")
